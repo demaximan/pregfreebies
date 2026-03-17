@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Claim Free Pampers Samples | MomSaverSpotlight</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: #f5f0eb;
+    font-family: 'Lato', sans-serif;
+    color: #2d2d2d;
+    min-height: 100vh;
+  }
+
+  .lp {
+    max-width: 420px;
+    margin: 0 auto;
+    background: #fff8f0;
+    min-height: 100vh;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: #0052A5;
+    padding: 22px 20px 30px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 140px; height: 140px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -25px; left: -25px;
+    width: 100px; height: 100px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+  }
+  .badge-free {
+    background: #FFD700;
+    color: #1a1a1a;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+  .brand-logo {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 23px;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+  .brand-logo span { color: #FFD700; }
+  .hero-trusted {
+    font-size: 12px;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 16px;
+  }
+  .hero-headline {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 25px;
+    color: #fff;
+    line-height: 1.25;
+    margin-bottom: 10px;
+  }
+  .hero-sub {
+    font-size: 14px;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 20px;
+  }
+  .pampers-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.28);
+    border-radius: 24px;
+    padding: 7px 16px;
+  }
+  .pampers-dot {
+    width: 28px; height: 28px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 900; font-size: 10px;
+    color: #0052A5;
+    font-family: 'Nunito', sans-serif;
+    flex-shrink: 0;
+  }
+  .pampers-txt { color: #fff; font-size: 13px; font-weight: 700; }
+
+  /* ── LIVE BAR ── */
+  .live-bar {
+    background: #fff3e0;
+    border-bottom: 1px solid #ffe0b0;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .live-dot {
+    width: 8px; height: 8px;
+    background: #e53935;
+    border-radius: 50%;
+    animation: pulse 1.4s infinite;
+    flex-shrink: 0;
+  }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.35} }
+  .live-text { font-size: 12.5px; color: #5d4037; font-weight: 600; }
+  .live-text b { color: #e53935; }
+
+  /* ── ACTIVITY ── */
+  .activity-pill {
+    background: #e8f5e9;
+    border-left: 3px solid #43a047;
+    padding: 8px 14px;
+    margin: 12px 16px 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .activity-pill p { font-size: 12.5px; color: #2e7d32; }
+  .activity-pill b { font-weight: 700; }
+
+  /* ── STATS ── */
+  .stats-row {
+    display: flex;
+    gap: 8px;
+    padding: 14px 16px 4px;
+  }
+  .stat-card {
+    flex: 1;
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    padding: 10px 8px;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 20px;
+    color: #0052A5;
+  }
+  .stat-label { font-size: 11px; color: #888; margin-top: 2px; }
+
+  /* ── PROGRESS ── */
+  .progress-wrap { padding: 14px 16px 4px; }
+  .progress-bar {
+    height: 6px;
+    background: #e8e8e8;
+    border-radius: 4px;
+    margin-bottom: 4px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    background: #e53935;
+    border-radius: 4px;
+    width: 73%;
+  }
+  .progress-label { font-size: 11px; color: #e53935; font-weight: 700; }
+
+  /* ── SECTION ── */
+  .section { padding: 18px 16px 4px; }
+  .section-title {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+  }
+
+  /* ── STEPS ── */
+  .steps { display: flex; flex-direction: column; gap: 10px; padding: 0 16px 4px; }
+  .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    padding: 12px;
+  }
+  .step-num {
+    width: 28px; height: 28px;
+    background: #0052A5;
+    color: #fff;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+  .step-text { font-size: 14px; color: #333; line-height: 1.45; }
+  .step-text b { font-weight: 700; color: #1a1a1a; display: block; margin-bottom: 2px; }
+
+  /* ── TRUST CHIPS ── */
+  .trust-row { display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 16px 14px; }
+  .trust-chip {
+    display: flex; align-items: center; gap: 5px;
+    background: #e8f5e9;
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 12px; color: #2e7d32; font-weight: 600;
+  }
+  .check {
+    width: 14px; height: 14px;
+    background: #43a047;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .check::after {
+    content: '';
+    display: block;
+    width: 4px; height: 7px;
+    border-right: 1.5px solid #fff;
+    border-bottom: 1.5px solid #fff;
+    transform: rotate(45deg) translate(-1px, -1px);
+  }
+
+  /* ── TESTIMONIAL ── */
+  .testimonial {
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    padding: 14px;
+    margin: 0 16px 14px;
+    position: relative;
+  }
+  .testimonial::before {
+    content: '\201C';
+    font-family: 'Nunito', sans-serif;
+    font-size: 52px;
+    color: #0052A5;
+    opacity: 0.18;
+    position: absolute;
+    top: -4px; left: 10px;
+    line-height: 1;
+  }
+  .testimonial p { font-size: 13.5px; color: #444; line-height: 1.55; padding-left: 8px; font-style: italic; }
+  .testimonial .author { font-size: 12px; color: #888; margin-top: 8px; font-style: normal; padding-left: 8px; }
+  .stars { color: #FFD700; font-size: 13px; }
+
+  /* ── URGENCY ── */
+  .urgency-box {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    margin: 0 16px 16px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .urgency-icon { font-size: 20px; flex-shrink: 0; margin-top: 1px; }
+  .urgency-text { font-size: 13px; color: #5d4037; line-height: 1.45; }
+  .urgency-text b { font-weight: 700; color: #e65100; }
+
+  /* ── CTA ── */
+  .cta-section { padding: 4px 16px 20px; }
+  .cta-btn {
+    display: block;
+    width: 100%;
+    background: #e53935;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 18px;
+    padding: 17px 16px;
+    border-radius: 12px;
+    letter-spacing: 0.2px;
+    transition: background 0.15s, transform 0.1s;
+  }
+  .cta-btn:hover { background: #c62828; }
+  .cta-btn:active { transform: scale(0.98); }
+  .cta-sub { text-align: center; font-size: 11.5px; color: #999; margin-top: 8px; }
+
+  /* ── DISCLAIMER ── */
+  .disclaimer { padding: 0 16px 16px; }
+  .disclaimer p { font-size: 11px; color: #bbb; line-height: 1.55; text-align: center; }
+
+  /* ── FAQ ── */
+  .faq-section { border-top: 1px solid #ece8e2; padding: 18px 16px 32px; }
+  .faq-item { margin-bottom: 14px; }
+  .faq-q { font-weight: 700; font-size: 13.5px; color: #1a1a1a; margin-bottom: 4px; }
+  .faq-a { font-size: 13px; color: #666; line-height: 1.55; }
+
+  /* ── DESKTOP REDIRECT ── */
+  @media (min-width: 520px) {
+    body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  }
+</style>
+</head>
+<body>
+
+<div class="lp">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="badge-free">100% Free — No Credit Card</div>
+    <div class="brand-logo">MomSaver<span>Spotlight</span></div>
+    <div class="hero-trusted">Trusted by 40,000+ U.S. families</div>
+    <div class="hero-headline">Claim Your Free Pampers Diaper Samples — Shipped to Your Door</div>
+    <div class="hero-sub">No cost. No catch. Real Pampers products for your family.</div>
+    <div class="pampers-badge">
+      <div class="pampers-dot">P</div>
+      <div class="pampers-txt">Official Pampers Sample Program</div>
+    </div>
+  </div>
+
+  <!-- LIVE BAR -->
+  <div class="live-bar">
+    <div class="live-dot"></div>
+    <div class="live-text"><b>3,200 samples</b> shipped this week &middot; Next batch closes <b>tonight</b></div>
+  </div>
+
+  <!-- ACTIVITY -->
+  <div class="activity-pill">
+    <p><b>Samantha from Ohio</b> just received her free Pampers Baby-Dry samples!</p>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="stat-num">40K+</div>
+      <div class="stat-label">Families Served</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">2 Min</div>
+      <div class="stat-label">To Apply</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">$0</div>
+      <div class="stat-label">Cost to You</div>
+    </div>
+  </div>
+
+  <!-- PROGRESS -->
+  <div class="progress-wrap">
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <div class="progress-label">73% of samples claimed — hurry, limited supply!</div>
+  </div>
+
+  <!-- STEPS -->
+  <div class="section">
+    <div class="section-title">Complete your registration in 4 steps</div>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-text"><b>Click Claim Now below</b>Confirm you're a U.S. resident to unlock your sample slot.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-text"><b>Enter your shipping info</b>Your name and address so we know where to send your Pampers.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-text"><b>Complete 3–5 sponsored deals</b>Quick and free — unlocks your sample shipment.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-text"><b>Your Pampers arrive at your door</b>Try Baby-Dry before committing to a full pack.</div>
+    </div>
+  </div>
+
+  <!-- TRUST -->
+  <div class="section" style="padding-bottom: 10px;">
+    <div class="section-title">Why families love this</div>
+  </div>
+  <div class="trust-row">
+    <div class="trust-chip"><div class="check"></div>100% free to sign up</div>
+    <div class="trust-chip"><div class="check"></div>No subscription</div>
+    <div class="trust-chip"><div class="check"></div>Fast &amp; secure</div>
+    <div class="trust-chip"><div class="check"></div>U.S. residents only</div>
+    <div class="trust-chip"><div class="check"></div>No pressure</div>
+    <div class="trust-chip"><div class="check"></div>Try before you buy</div>
+  </div>
+
+  <!-- TESTIMONIAL -->
+  <div class="testimonial">
+    <p>I was skeptical at first but the samples arrived in under a week. My baby loves the Baby-Dry overnight ones — we're switching for good.</p>
+    <div class="author"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> &mdash; Jessica M., mom of 2, Texas</div>
+  </div>
+
+  <!-- URGENCY -->
+  <div class="urgency-box">
+    <div class="urgency-icon">&#9203;</div>
+    <div class="urgency-text"><b>Act fast — limited samples available.</b> Your slot is only reserved once you confirm eligibility and enter your address.</div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <a href="https://trksy.org/aff_c?offer_id=2859&aff_id=1849" class="cta-btn">Claim My Free Pampers Samples &#8594;</a>
+    <div class="cta-sub">U.S. residents only &middot; Takes under 2 minutes &middot; 100% free</div>
+  </div>
+
+  <!-- DISCLAIMER -->
+  <div class="disclaimer">
+    <p>By clicking above you confirm you are a U.S. resident and agree to the program terms. Sample availability varies. MomSaverSpotlight is an independent rewards platform and is not affiliated with Procter &amp; Gamble or Pampers.</p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <div class="section-title" style="margin-bottom:14px;">Common questions</div>
+    <div class="faq-item">
+      <div class="faq-q">Is this actually free?</div>
+      <div class="faq-a">Yes — there are no fees, no credit cards, and no subscriptions required to receive your samples.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Who qualifies?</div>
+      <div class="faq-a">U.S. residents only. Perfect for new parents, expecting moms, caregivers, and families on a budget.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What are the "sponsored deals"?</div>
+      <div class="faq-a">Short, free partner offers that unlock your sample shipment. Most take under a minute each.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How long does shipping take?</div>
+      <div class="faq-a">Most families receive their samples within 5–10 business days of confirming eligibility.</div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
